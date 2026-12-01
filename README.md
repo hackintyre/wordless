@@ -6,8 +6,9 @@ Offline desktop writing studio — source and automated Windows build kit.
 ## Build and run
 1. Extract the ZIP to a NEW local folder on Windows 10/11 x64 (Intel/AMD).
 2. Double-click `BUILD_WORDLESS_EXE.bat`. Keep internet connected for dependency/build-tool downloads.
-3. Wait for SUCCESS. Run the newly produced `Wordless.exe` beside the batch file.
-4. Test on copies of documents, then disconnect networking and test again.
+3. Wait for SUCCESS. Access the new `dist` folder, then `win-unpacked`.
+4. Launch the `Wordless.exe` program.
+5. Test on copies of documents, then disconnect networking and test again.
 
 ## What's new in 2.1.0
 
